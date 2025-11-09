@@ -1,0 +1,3 @@
+Now that we’ve wrapped up the brainstorming process, can you compile our findings into a comprehensive, writer-ready specification? Include all relevant requirements, choices, writing strategies, and a higher-level structural outline with section headers and key arguments that leaves room for the writer to develop the specifics so a writer can immediately begin implementation.
+
+Store the spec in spec.md.
